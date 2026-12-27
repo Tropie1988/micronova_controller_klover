@@ -4,7 +4,7 @@ Klover Style 180 Idro adaptation and serial protocol research based on the origi
 
 ## Project status
 
-The historical controller sketches are preserved in Git history; no current controller firmware is published yet. The newer experimental firmware v2.1.7 is not yet published: virtual power keys and endpoint guards were tested with the stove OFF on 27 December 2026. Control during WORK is not validated. Compatibility with other stove models is not established.
+The first public experimental firmware, [v2.1.8-test — WORK State Validation](firmware/esp8266/Klover_v2_1_8_Serial_Key_Test/), is available for supervised testing. The maintainer reports it working on the Klover Style 180 Idro; extended validation is ongoing. Compatibility with other models is not established. Historical sketches remain in Git history.
 
 ## Hardware and features
 
@@ -12,7 +12,7 @@ The historical controller sketches are preserved in Git history; no current cont
 - MQTT monitoring and Home Assistant integration.
 - Water, external buffer probe and flue temperatures, stove state and effective power.
 - Experimental selected-power readback and virtual display keys, with endpoint guards and feedback checks.
-- Future work: reviewed firmware release, working-state validation, Modbus TCP and Siemens LOGO! integration.
+- Future work: extended working-state validation, reviewed stable firmware release, Modbus TCP and Siemens LOGO! integration.
 
 ## Verified register highlights
 
@@ -46,7 +46,7 @@ Historical sketches remain accessible in [Git history](https://github.com/Tropie
 
 ## Safety
 
-Experimental research on one appliance. Do not bypass combustion, thermal, alarm, startup or cooldown protections. Do not use direct EEPROM power writes or assume register compatibility across boards. The latest experimental key-control tests were performed only with the stove OFF. Failed or ambiguous feedback must stop automatic control.
+Experimental research on one appliance. Do not bypass combustion, thermal, alarm, startup or cooldown protections. Do not use direct EEPROM power writes or assume register compatibility across boards. Experimental power control is restricted to OFF and WORK; extended WORK validation is ongoing. Failed or ambiguous feedback must stop automatic control.
 
 ## Credits and references
 
