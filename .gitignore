@@ -1,2 +1,16 @@
 /.vscode
 /ArduinoBuild
+
+# Local credentials and configuration
+secrets.h
+arduino_secrets.h
+.env
+.env.*
+!.env.example
+
+# Local build outputs and private research archives
+build/
+.pio/
+*.bin
+*.elf
+*_PRIVATE*.zip

@@ -1,6 +1,6 @@
 # MicroNova Controller — Klover Style 180 Hydro
 
-ESP8266 serial gateway and protocol research for the Klover Style 180 Idro pellet stove, developed at Cascina Malù. This repository is a fork of [philibertc/micronova_controller](https://github.com/philibertc/micronova_controller), with Klover-specific adaptations and experimental findings.
+Klover Style 180 Idro adaptation and serial protocol research based on the original [MicroNova Controller project by Philibert Cheminot](https://github.com/philibertc/micronova_controller). Klover-specific experiments and validation carried out at Cascina Malù.
 
 ## Project status
 
