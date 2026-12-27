@@ -4,7 +4,7 @@ ESP8266 serial gateway and protocol research for the Klover Style 180 Idro pelle
 
 ## Project status
 
-The historical Arduino sketches are available here. The newer experimental firmware v2.1.7 is not yet published: virtual power keys and endpoint guards were tested with the stove OFF on 27 December 2026. Control during WORK is not validated. Compatibility with other stove models is not established.
+The historical controller sketches are preserved in Git history; no current controller firmware is published yet. The newer experimental firmware v2.1.7 is not yet published: virtual power keys and endpoint guards were tested with the stove OFF on 27 December 2026. Control during WORK is not validated. Compatibility with other stove models is not established.
 
 ## Hardware and features
 
@@ -38,11 +38,11 @@ The selected and effective power are distinct. See the protocol notes for eviden
 | [Test log](docs/TEST_LOG_2026-12-27.md) | Recorded experimental results |
 | [Navel 2.0 research](docs/NAVEL_2_RESEARCH.md) | Hardware and security observations |
 | [Publication checklist](docs/PUBLICATION_CHECKLIST.md) | Safety, credentials and publication checks |
-| [Original sketch](micronova_controller.ino) | Historical inherited Arduino sketch |
-| [Klover sketch](micronova_controller_klover.ino) | Historical Klover adaptation |
-| [ESP8266 tests](tests/esp8266/) | Historical experiments |
+| [RAM scanner](tools/micronova_ram_scanner/) | Standalone diagnostic utility, untested revision |
+| [Roadmap](ROADMAP.md) | Planned development |
+| [Changelog](CHANGELOG.md) | Research and repository changes |
 
-The historical sketches are retained unchanged, not recommended as a validated current release. Review all configuration and safety behavior before use.
+Historical sketches remain accessible in [Git history](https://github.com/Tropie1988/micronova_controller_klover/tree/3e3522cf8f40f62645dcd2d68f8c42688c4e5700). The standalone scanner is experimental and has not yet been compiled or hardware-tested.
 
 ## Safety
 
