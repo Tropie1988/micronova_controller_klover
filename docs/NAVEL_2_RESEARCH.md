@@ -10,6 +10,10 @@ The original Klover Navel 2.0 gateway was studied during the same investigation.
 - CN6 service access (user-numbered): 1 GPIO0 (BOOT), 2 EN (RESET), 3 3V3, 4 GND.
 - The factory CN2 wiring and electrical rails require further verification; **do not infer voltage/pinout from wire color**.
 
+![Annotated MicroNova COD.T009_3 PCB showing CN5 UART and CN6 service connections](navel2-t009-3-service-pinout.jpg)
+
+*Figure 1 — Original Navel 2.0 PCB photographed and annotated at Cascina Malù. Connector numbering is user-defined; the rightmost handwritten numbers refer to physical ESP32-WROOM-32 module pads, not GPIO numbers. Pin assignments were established by continuity measurements. Only the first four CN6 pads were identified.*
+
 The service setup used an external USB-UART with 3.3 V signaling. RX↔TX crossed, a single common GND, and Navel powered through its own 12 V adapter. **Neither USB-UART VCC nor 5 V was connected to the ESP32 3V3 rail.** GPIO0 and EN were temporarily grounded using pushbuttons to enter ROM download mode.
 
 ## Read-only flash/eFuse inspection
@@ -24,4 +28,4 @@ An older separate display PCB bore `COD.Q007_0`; its associated capacitive daugh
 
 ## Reproducibility and boundaries
 
-Photos, original firmware, utility captures and eFuse raw output should remain in a **private evidence archive** until individually reviewed for credentials, hardware serials, MAC addresses, proprietary material, and personally identifying information. This note intentionally contains only the technical summary.
+Photos, original firmware, utility captures and eFuse raw output should remain in a **private evidence archive** until individually reviewed for credentials, hardware serials, MAC addresses, proprietary material, and personally identifying information. The annotated service-pinout photograph above is included as a public hardware reference; other evidence remains subject to individual review.
