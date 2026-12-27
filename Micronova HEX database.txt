@@ -9,4 +9,17 @@ External boiler probe (if present): 0x4d
 Fumes temperature: 0x5a
 Working power: 0x34
 Internal boiler temperature: 0x03
-External boiler target temperature: 0x51 
+External boiler target temperature: 0x51
+
+--- Research update: 2026-12-27 ---
+Verified on Klover Style 180 Idro only; original 140/180/220 heading is historical, not a new compatibility claim.
+RAM bank 0x00; EEPROM read bank 0x20.
+RAM 0x34: effective power, not selected power.
+RAM 0x21: observed 0 OFF, 4 WORK, 6 final cleaning.
+RAM 0x51: water setpoint (historically labelled external boiler target).
+EEPROM 0x7F: selected power 1-5, verified by readback.
+EEPROM 0x30: remained 0 at P1 and P3; not confirmed as power on this unit.
+EEPROM 0xFA: time-varying, likely clock minutes; not power.
+RAM 0x58: experimental virtual-key interface, validated OFF only; see docs/KLOVER_STYLE_180.md for context and limitations.
+Read response checksum = (bank + address + value) modulo 256.
+Do not infer write permissions from this register list.
